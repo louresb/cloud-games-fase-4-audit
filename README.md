@@ -1,3 +1,5 @@
+<!-- readme-language: pt-BR -->
+
 # FIAP Cloud Games - Audit Service (Fase 4)
 
 Serviço centralizado de auditoria que consome eventos de integração dos demais domínios e mantém um histórico append-only no Amazon DynamoDB. Os registros podem ser consultados por tenant, tipo de evento ou identificador de correlação.
